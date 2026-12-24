@@ -19,11 +19,32 @@ Published by **[The Med Space Report](https://themedspacereport.com/)** · Edite
 | **Authentication** | None (public, read-only) |
 | **Interactive Checklist** | `https://themedspacereport.com/tools/healthcare-lease-review-checklist/` |
 | **Server Card** | `https://themedspacereport.com/.well-known/mcp/server-card.json` |
+| **Agent Skills Index** | `https://themedspacereport.com/.well-known/agent-skills/index.json` |
+| **ARD Manifest** | `https://themedspacereport.com/.well-known/ard.json` |
+| **API Catalog (RFC 9727)** | `https://themedspacereport.com/.well-known/api-catalog` |
 | **AI Docs (`llms.txt`)** | `https://themedspacereport.com/llms.txt` |
+| **Full Corpus (`llms-full.txt`)** | `https://themedspacereport.com/llms-full.txt` |
 | **Privacy Policy** | `https://themedspacereport.com/privacy-policy/` |
 | **Terms of Use** | `https://themedspacereport.com/terms/` |
 
 ---
+
+## Interactive MCP Apps (`ui://` Resources)
+
+Tools return rich plain-text fallback **and** declare interactive MCP App views (`text/html;profile=mcp-app`) that render directly inside Claude, ChatGPT, Microsoft 365 Copilot, and other MCP Apps hosts:
+
+| Resource URI | Linked Tool | What It Renders |
+| :--- | :--- | :--- |
+| `ui://the-med-space-report/lease-vs-purchase.html` | `calculate_lease_vs_purchase` | Live 10-year Lease vs. Purchase break-even chart (inline SVG) with interactive sliders for SF, base rent, purchase price, down payment, loan rate, and build-out cost. |
+| `ui://the-med-space-report/lease-checklist.html` | `get_healthcare_lease_checklist` | Interactive 10-point Healthcare Lease Review Checklist with specialty/deal-type filters, progress checkboxes, and expandable asks/fallbacks. Zero uploads or text boxes. |
+
+## Guided MCP Prompts
+
+| Prompt | Purpose |
+| :--- | :--- |
+| `review_clinic_lease` | Pulls the 10-point checklist and runs a local, non-`"Pass"` informational lease review. |
+| `lease_vs_buy_analysis` | Runs `calculate_lease_vs_purchase`, `calculate_medical_buildout_ti_gap`, and `calculate_building_capex_reserve` together. |
+| `compare_clinic_lease_offer` | Models true lease cost and TI gap against North Puget Sound market benchmarks. |
 
 ## Tools (8 Read-Only Tools)
 
@@ -41,6 +62,13 @@ Every tool explicitly sets `readOnlyHint: true`, `destructiveHint: false`, `idem
 | `get_healthcare_real_estate_guide` | Retrieve full published text, metadata, and canonical URL for a guide by slug. |
 
 > **Privacy note:** `get_healthcare_lease_checklist` accepts only `specialty`, `deal_type`, and `topic` filters. Your AI assistant applies the rubric locally inside your own chat — zero confidential lease text is ever uploaded to or stored by The Med Space Report.
+
+## Hosted Agent Skills
+
+Discovered at `https://themedspacereport.com/.well-known/agent-skills/index.json` (with SHA-256 digests):
+- `healthcare-lease-review`
+- `clinic-lease-vs-buy`
+- `north-puget-sound-benchmarks`
 
 ---
 
