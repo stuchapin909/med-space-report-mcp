@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "the-med-space-report",
+  "version": "1.0.0",
+  "description": "Healthcare commercial real estate calculators and Seattle & North Puget Sound medical, dental, veterinary, and optometry lease guides from The Med Space Report."
+}

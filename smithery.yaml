@@ -1,0 +1,14 @@
+# Smithery metadata for The Med Space Report Remote MCP Server
+name: the-med-space-report
+displayName: The Med Space Report — Healthcare Real Estate Tools
+description: >-
+  Free, read-only healthcare commercial real estate calculators and Seattle / North
+  Puget Sound medical, dental, veterinary, and optometry lease guides.
+homepage: https://themedspacereport.com/
+transport: streamable-http
+url: https://themedspacereport.com/mcp/
+authentication: none
+categories:
+  - finance
+  - real-estate
+  - healthcare

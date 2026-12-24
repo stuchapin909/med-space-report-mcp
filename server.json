@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.stuchapin909/med-space-report-mcp",
+  "title": "The Med Space Report",
+  "description": "Healthcare commercial real estate calculators and Seattle/WA medical lease guides.",
+  "repository": {
+    "url": "https://github.com/stuchapin909/med-space-report-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://themedspacereport.com/mcp/"
+    }
+  ]
+}

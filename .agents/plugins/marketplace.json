@@ -1,0 +1,20 @@
+{
+  "name": "med-space-report-marketplace",
+  "plugins": [
+    {
+      "name": "the-med-space-report",
+      "source": {
+        "source": "local",
+        "path": "./plugins/the-med-space-report"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Finance",
+      "interface": {
+        "displayName": "The Med Space Report"
+      }
+    }
+  ]
+}
