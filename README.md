@@ -20,7 +20,8 @@ Published by **[The Med Space Report](https://themedspacereport.com/)** · Edite
 | **Interactive Checklist** | `https://themedspacereport.com/tools/healthcare-lease-review-checklist/` |
 | **Server Card** | `https://themedspacereport.com/.well-known/mcp/server-card.json` |
 | **AI Docs (`llms.txt`)** | `https://themedspacereport.com/llms.txt` |
-| **Privacy Policy** | `https://themedspacereport.com/privacy/` |
+| **Privacy Policy** | `https://themedspacereport.com/privacy-policy/` |
+| **Terms of Use** | `https://themedspacereport.com/terms/` |
 
 ---
 
